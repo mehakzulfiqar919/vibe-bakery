@@ -1,0 +1,5 @@
+# Security: config files contain DB credentials and should never
+# be served directly, even though PHP execution would normally
+# just show a blank page (no output) — this blocks access entirely.
+
+Require all denied

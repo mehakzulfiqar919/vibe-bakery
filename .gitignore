@@ -1,0 +1,43 @@
+# ============================================================
+# VIBE BAKER — .gitignore
+# ============================================================
+# Keeps local secrets, uploaded content, and OS/editor junk out
+# of your GitHub repo. Nothing here affects how the site runs
+# locally or on XAMPP — these rules only apply when you use git.
+
+# ---- Local database credentials ----
+# If you ever put real DB credentials directly in this file
+# instead of using safe defaults, uncomment the next line so
+# your password never gets pushed to GitHub:
+ config/database.php
+
+# ---- User-uploaded content (product/gallery/hero/about/logo images) ----
+# These are generated at runtime by the Admin Panel and are specific
+# to whoever is running the site — they don't belong in git history.
+uploads/*
+!uploads/.gitkeep
+!uploads/products/.gitkeep
+!uploads/gallery/.gitkeep
+!uploads/hero/.gitkeep
+!uploads/about/.gitkeep
+!uploads/logo/.gitkeep
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Editor / IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- Logs ----
+*.log
+error_log
+
+# ---- Environment-specific (if you add a .env file later) ----
+.env
+.env.local
+/config/database.php
